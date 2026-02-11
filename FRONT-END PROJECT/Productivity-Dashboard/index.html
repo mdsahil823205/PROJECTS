@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Productivity Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <main>
+        <!-- this section is for all elements  -->
+        <section class="AllElements">
+            <section class="todo-list elem" id="0">
+                <img src="https://media.istockphoto.com/id/1384700413/vector/to-do-list-with-clipboard.jpg?s=612x612&w=0&k=20&c=naH67PLQVD5JuC9Z96DFTw8gZT3waRNOgOL23UyHRFw="
+                    alt="" />
+                <h2>to do list</h2>
+            </section>
+            <section class="daily-planner elem" id="1">
+                <img src="https://i.pinimg.com/736x/c8/3c/a1/c83ca13717f7e51bcb7d391f13a76153.jpg" alt="" />
+                <h2>daily-planner</h2>
+            </section>
+            <section class="motivation elem" id="2">
+                <img src="https://otservices.wustl.edu/app/uploads/2022/01/Motivation-Image.jpg" alt="" />
+                <h2>motivation</h2>
+            </section>
+            <section class="pomodoro-timer elem" id="3">
+                <img src="https://i.pinimg.com/736x/c6/9b/9e/c69b9e355b474bc718ed25430cf411a7.jpg" alt="" />
+                <h2>pomodoro timer</h2>
+            </section>
+            <section class="daily-goals elem" id="4">
+                <img src="https://i.pinimg.com/1200x/85/dc/e0/85dce0f7da51a1b2a466d33d917a15b8.jpg" alt="" />
+                <h2>daily goals</h2>
+            </section>
+        </section>
+        <section class="ElemFullPage todo-list-full-page">
+            <button class="back" id="0">close</button>
+            <h2>your personalised task list</h2>
+            <div class="container">
+                <div class="addTask">
+                    <form>
+                        <input type="text" name="" id="" placeholder="Enter your task">
+                        <textarea name="" id=""></textarea>
+                        <div class="taskcheck">
+                            <input type="checkbox" name="" id="checkbox">
+                            <label for="checkbox">marks as important</label>
+                        </div>
+                        <button>Add task</button>
+                    </form>
+                </div>
+                <div class="allTask">
+                    <div class="task">
+                        <h2>this is your task</h2>
+                        <button class="comp">marks as complete</button>
+                        <button class="del">delete</button>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+        <section class="ElemFullPage daily-planner-full-page">
+            <button class="back" id="1">close</button>
+            <h2>daily-planner</h2>
+        </section>
+        <section class="ElemFullPage motivation-full-page">
+            <button class="back" id="2">close</button>
+            <h2>motivation</h2>
+        </section>
+        <section class="ElemFullPage pomodoro-timer-full-page">
+            <button class="back" id="3">close</button>
+            <h2>pomodoro timer</h2>
+        </section>
+        <section class="ElemFullPage daily-goals-full-page">
+            <button class="back" id="4">close</button>
+            <h2>daily goals</h2>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>

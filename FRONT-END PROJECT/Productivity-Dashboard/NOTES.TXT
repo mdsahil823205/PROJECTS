@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main>
+        <nav></nav>
+        <section class="allElems">
+            <div class="Todo Elem " id="0">
+                <img src="https://i.pinimg.com/736x/40/76/fc/4076fcfe75ac91635549cda45a12fe6a.jpg" alt="">
+                <h2>to-do list</h2>
+            </div>
+            <div class="daily Elem " id="1">
+                <img src="https://i.pinimg.com/1200x/a3/90/5e/a3905e87dae5440f7f4e1871313679de.jpg" alt="">
+                <h2>daily planner</h2>
+            </div>
+            <div class="moti Elem " id="2">
+                <img src="https://i.pinimg.com/1200x/3c/08/2e/3c082e78ad77ad958917e22b93443f91.jpg" alt="">
+                <h2>motivation</h2>
+            </div>
+            <div class="pomo Elem " id="3">
+                <img src="https://i.pinimg.com/736x/8d/2a/38/8d2a3844161d1ec66c07f53ac505a231.jpg" alt="">
+                <h2>pomodoro timer</h2>
+            </div>
+            <div class="goal Elem " id="4">
+                <img src="https://i.pinimg.com/736x/55/ac/48/55ac483e3b7d718ce07019a1767d568e.jpg" alt="">
+                <h2>daily goal</h2>
+            </div>
+        </section>
+        <section class="fullElem">
+            <h1>to-do list</h1>
+        </section>
+        <section class="fullElem">
+            <h1>daily planner</h1>
+        </section>
+        <section class="fullElem">
+            <h1>motivation</h1>
+        </section>
+        <section class="fullElem">
+            <h1>pomodoro timer</h1>
+        </section>
+        <section class="fullElem">
+            <h1>daily goal</h1>
+        </section>
+
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
+
+
+
+
+// css   
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Gilroy";
+    color: rgb(234, 234, 234);
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+    background-color: rgb(39, 38, 38);
+}
+
+:root {
+
+    --bg-color: #213448;
+    --primary: #EAE0CF;
+    --seconmdary: #547792;
+    --trinory: #94B4C1;
+}
+
+main {
+    height: 100%;
+    width: 100%;
+    background-color: var(--bg-color);
+
+}
+
+nav {
+    height: 3rem;
+    width: 100%;
+    background: var(--trinory);
+    display: none;
+}
+
+section.allElems {
+    min-height: 100%;
+    width: 100%;
+    background-color: var(--seconmdary);
+    display: flex;
+    gap: 20px;
+    padding: 20px 30px;
+    flex-wrap: wrap;
+    position: absolute;
+    
+}
+
+section .Elem {
+    background-color: var(--primary);
+    height: 300px;
+    width: 270px;
+    border-radius: 20px;
+    overflow: hidden;
+    position: relative;
+    transition: all linear 0.5s;
+}
+
+section .Elem:active {
+    scale: 0.93;
+}
+
+.Elem img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.Elem h2 {
+    color: rgb(21, 15, 61);
+    position: absolute;
+    bottom: 8px;
+    right: 12px;
+    text-transform: capitalize;
+}
+
+.fullElem {
+    height: 100%;
+    width: 100%;
+    background-color: var(--seconmdary);
+    padding: 40px;
+    font-size: 3rem;
+    text-transform: capitalize;
+    display: none;
+    position: absolute;
+}  
+
+
+//JAVASCRIPT
+let allElem = document.querySelectorAll(".Elem");
+let fullelem = document.querySelectorAll(".fullElem")
+allElem.forEach((elem) => {
+    elem.addEventListener("click", () => {
+        fullelem[elem.id].style.display = 'block'
+    })
+})

@@ -1,0 +1,209 @@
+@font-face {
+    font-family: font;
+    src: url('./sf-pro-display_semibold.woff2');
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gilroy';
+    color: rgb(234, 234, 234);
+    font-family: font
+}
+
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+    background-color: rgb(39, 38, 38);
+}
+
+/* // this section is for AllElements name is={.AllElements} */
+section.AllElements {
+    height: 100vh;
+    width: 100%;
+    background-color: rgb(9, 26, 9);
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 30px;
+    position: absolute;
+}
+
+/* // this section is for allements children name is={.elem}*/
+section.elem {
+    height: 270px;
+    width: 220px;
+    border: 0.5px solid rgba(135, 131, 131, 0.655);
+    background-color: rgba(188, 186, 186, 0.11);
+    border-radius: 10px;
+    position: relative;
+    overflow: hidden;
+    user-select: none;
+    transition: all ease 0.6s;
+    box-shadow: 0 0 10px rgba(139, 138, 138, 0.292);
+    flex-shrink: 1;
+}
+
+section.elem:active {
+    scale: 0.93;
+}
+
+section.elem img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+section.elem h2 {
+    font-size: 1.2rem;
+    text-transform: capitalize;
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    color: rgb(96, 94, 94);
+}
+
+section.ElemFullPage {
+    height: 100vh;
+    width: 100%;
+    border-top: 2px solid;
+    background-color: rgb(9, 26, 9);
+    padding: 30px;
+    font-size: 3rem;
+    display: none;
+    position: absolute;
+    text-transform: capitalize;
+}
+
+.back {
+    background-color: red;
+    padding: 8px 20px;
+    outline: none;
+    border: none;
+    font-size: 1rem;
+    border-radius: 10px;
+    position: absolute;
+    right: 5%;
+    transition: all ease 0.6s;
+
+}
+
+.back:active {
+    scale: 0.90;
+}
+
+.todo-list-full-page {
+    display: none;
+}
+
+.todo-list-full-page h2 {
+    font-size: 40px;
+}
+
+.todo-list-full-page .container {
+    width: 100%;
+    height: 95%;
+    /* background-color: rgb(177, 117, 26); */
+    gap: 10px;
+    padding: 10px;
+    display: flex;
+}
+
+.todo-list-full-page .container .addTask {
+    height: 100%;
+    width: 36%;
+    background-color: teal;
+    border-radius: 10px;
+    overflow: hidden;
+
+}
+
+.todo-list-full-page .container .addTask form {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 90px 20px;
+    gap: 10px;
+}
+
+.todo-list-full-page .container .addTask form input {
+    font-size: 1.2rem;
+    padding: 10px 20px;
+    color: black;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+}
+
+.todo-list-full-page .container .addTask form textarea {
+    padding: 10px 20px;
+    color: black;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    width: 90%;
+}
+
+.todo-list-full-page .container .addTask form .taskcheck {
+    font-size: 17px;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    /* background-color: aqua; */
+    width: 100%;
+    gap: 5px;
+}
+
+.todo-list-full-page .container .addTask form button {
+    color: black;
+    padding: 10px 20px;
+    font-weight: 700;
+    font-size: 1.2rem;
+}
+
+.todo-list-full-page .container .allTask {
+    height: 100%;
+    width: 63%;
+    background-color: rgb(14, 179, 140);
+    border-radius: 10px;
+    padding: 10px 5px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    overflow: auto;
+   
+}
+.todo-list-full-page .container .allTask .task{
+    width: 100%;
+    background-color: rgb(57, 52, 52);
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 20px;
+     border-radius: 10px;
+}
+.todo-list-full-page .container .allTask .task h2{
+    font-size: 25px;
+}
+.todo-list-full-page .container .allTask .task .comp{
+    background-color: rgb(71, 114, 100);
+    padding: 6px 16px ;
+    border: none;
+    margin-left: 280px;
+    border-radius: 5px;
+}
+.todo-list-full-page .container .allTask .task .del{
+    background-color: rgb(214, 12, 12);
+    padding: 6px 16px ;
+    border: none;
+    border-radius: 5px;
+}
+.todo-list-full-page .container .allTask .task .del:active{
+scale: 0.96;
+}
+.todo-list-full-page .container .allTask .task .comp:active{
+scale: 0.96;
+}
